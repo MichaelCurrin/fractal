@@ -30,6 +30,21 @@ When there is a new release of this theme which you want to use locally, run:
 bundle update fractal
 ```
 
+### Fix the `google-protobuf` load error
+
+Ruby 3.4 no longer includes `google-protobuf` as a default gem. Fractal declares it as a dependency so Bundler installs it, but Jekyll may try to load the gem using its package name (`google-protobuf`). The gem’s Ruby entry point is `google/protobuf`, so the build can still **fail** even when `bundle list` shows it installed.
+
+How to fix it:
+
+1. In the site repository, add `lib/google-protobuf.rb`:
+    ```ruby
+    require "google/protobuf"
+    ```
+1. Ensure `lib/` is on Ruby’s load path when running Jekyll. For example:
+    ```sh
+    RUBYLIB="./lib${RUBYLIB:+:$RUBYLIB}" bundle exec jekyll build
+    ```
+
 ### Install with Bundler
 
 Then install project dependencies with Bundler:
