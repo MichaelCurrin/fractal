@@ -25,6 +25,8 @@ Gem::Specification.new do |spec|
   spec.add_runtime_dependency "csv", "~> 3.0"
   spec.add_runtime_dependency "google-protobuf", "~> 3.25"
   spec.add_runtime_dependency "logger", "~> 1.6", ">= 1.6.4"
+  # Resolve google-protobuf install error.
+  spec.add_runtime_dependency "rake", "~> 13.0"
 
   # Match GH Pages locked versions.
   spec.add_runtime_dependency "jekyll-feed", "~> 0.15"
@@ -34,6 +36,4 @@ Gem::Specification.new do |spec|
   spec.add_runtime_dependency "jekyll-titles-from-headings", "~> 0.5"
 
   spec.add_development_dependency "bundler", ">= 1.15"
-  # Resolve google-protobuf install error.
-  spec.add_development_dependency "rake", "~> 13.0"
 end
