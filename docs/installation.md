@@ -19,11 +19,16 @@ Set up your gems:
     gem "jekyll", "~> 4.2"
     gem "webrick", "~> 1.7"
 
-    gem "fractal", "~> 4", git: "https://github.com/MichaelCurrin/fractal"
+    gem "fractal", "~> 5", git: "https://github.com/MichaelCurrin/fractal"
     ```
 
-
 e.g. [Gemfile](https://github.com/MichaelCurrin/dev-cheatsheets/blob/master/Gemfile) in Dev Cheatsheets.
+
+When there is a new release of this theme which you want to use locally, run:
+
+```sh
+bundle update fractal
+```
 
 ### Install with Bundler
 
