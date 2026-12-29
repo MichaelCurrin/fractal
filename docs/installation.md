@@ -44,6 +44,10 @@ How to fix it:
     ```sh
     RUBYLIB="./lib${RUBYLIB:+:$RUBYLIB}" bundle exec jekyll build
     ```
+    Or in `Makefile`:
+    ```makefile
+    export RUBYLIB := ./lib$(if $(RUBYLIB),:$(RUBYLIB))
+    ```
 
 ### Install with Bundler
 
