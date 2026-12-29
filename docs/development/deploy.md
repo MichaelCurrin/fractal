@@ -13,8 +13,11 @@ $ make build
 When creating a release:
 
 - Increment the version in the `.gemspec` file.
-- Create a tag.
-
+- Create a commit with a tag as below:
+    ```sh
+    VSN='5.2.0'
+    git add fractal.gemspec && git commit -m "chore(release): $VSN" && git tag "v$VSN"
+    ```
 
 ## GitHub Pages
 

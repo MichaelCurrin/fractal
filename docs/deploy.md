@@ -1,5 +1,5 @@
 # Deploy
-> Configurie GitHub Pages environment and CI
+> Configure GitHub Pages environment and CI
 
 ## Enable GH Pages
 
@@ -16,6 +16,6 @@ Push to GitHub and your site will build.
 
 This is necessary if you want to use Jekyll 4. Set up GitHub Actions with a custom environment to build and deploy your site to a `gh-pages` branch.
 
-See [main.yml](https://github.com/MichaelCurrin/dev-cheatsheets/blob/master/.github/workflows/main.yml) in Dev Cheatsheets. 
+See [main.yml](https://github.com/MichaelCurrin/dev-cheatsheets/blob/master/.github/workflows/main.yml) in Dev Cheatsheets.
 
 Copy this file to your repo as the same path - `.github/workflows/main.yml`.
