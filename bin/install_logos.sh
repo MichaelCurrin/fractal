@@ -4,7 +4,7 @@
 # This is only meant to be rrun locally.
 #
 # This clones the SimpleIcons repo as an ignored directory and copies desired SVG files into this
-# theme, so they can be commited.
+# theme, so they can be committed.
 #
 # It would be possible to use a submodule instead. But it would not be useful, as we do not care
 # about locking to repo commit or including the directory in our repo theme.

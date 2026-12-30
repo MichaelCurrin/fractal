@@ -1,6 +1,6 @@
 # Contributing
 
-This repo is a theme setup specifcally my own use. I'm not expecting other people to use, so am not expecting new features. But if you have a fix, that is welcome.
+This repo is a theme setup specifically my own use. I'm not expecting other people to use, so am not expecting new features. But if you have a fix, that is welcome.
 
 
 ## Issues
